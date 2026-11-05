@@ -1,4 +1,3 @@
----
 # Mythara Labs LLC
 
 **Accountable AI software, built in Denver, Colorado.**
@@ -21,4 +20,3 @@ SoulCradle licensing pilots are open: $5,000 self-guided and $15,000 white glove
 - Blog (the working paper trail): https://mytharalabsllc.github.io/Mythara-Blog/
 - YouTube: https://www.youtube.com/@mytharashow
 - Contact: MytharaLabsLLC@yahoo.com
----
